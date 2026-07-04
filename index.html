@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+function Car(model,brand,year) {
+this.brand=brand;
+this.model=model;
+this.year=year;
+this.detaile = function(){
+console.log("this is "+ this.model + this.brand + this.year);
+
+
+} 
+
+    
+}
+ let c1 = new Car(" car","vigoDala ", 2004 )
+ let c2 = new Car("Honda ","Civic "," 2022")
+c1.detaile()
+c2.detaile()
+
+
+function Employee(name,salary) {
+    this.name = name;
+    this.salary = salary;
+    this.showInfo = function(){
+
+console.log("Employee name is  " + this.name + "and salary  is " + salary);
+
+
+    }
+
+    
+}
+let E1 = new Employee("Nida ", 50000)
+E1.showInfo()
+
+
+    </script>
+</body>
+</html>
